@@ -1,0 +1,17 @@
+{
+  "cxxNamespace": ["audioworklets"],
+  "ios": {
+    "iosModuleName": "AudioWorklets"
+  },
+  "android": {
+    "androidNamespace": ["audioworklets"],
+    "androidCxxLibName": "audioworklets"
+  },
+  "autolinking": {
+    "AudioWorklets": {
+      "swift": "AudioWorklets",
+      "kotlin": "AudioWorklets"
+    }
+  },
+  "ignorePaths": ["node_modules"]
+}
